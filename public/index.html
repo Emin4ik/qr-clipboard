@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QR Clipboard</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="center">
+    <div id="card" class="card">
+      <div class="hint">Scan QR with phone → enter Paste and Send</div>
+
+      <div id="qrWrap" class="qrWrap">
+        <div id="qr" class="qr"></div>
+        <div class="codeRow">
+          <span class="codeLabel">Code:</span>
+          <span id="roomCode" class="code"></span>
+        </div>
+      </div>
+
+      <div id="result" class="result hidden">
+        <div class="resultTitle">Получено:</div>
+        <pre id="resultText" class="resultText"></pre>
+        <button id="copyBtn" class="btn">Скопировать</button>
+        <button id="newBtn" class="btn btnGhost">Новый QR</button>
+      </div>
+
+      <div id="status" class="status"></div>
+    </div>
+  </main>
+
+  <!-- QR lib from CDN (интернет у тебя ОК) -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

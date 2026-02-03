@@ -1,0 +1,146 @@
+:root {
+    --bg: #000;
+    --fg: #fff;
+    --muted: rgba(255,255,255,.65);
+    --card: rgba(255,255,255,.06);
+    --stroke: rgba(255,255,255,.12);
+  }
+  
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+  }
+  
+  .center {
+    min-height: 100%;
+    display: grid;
+    place-items: center;
+    padding: 18px;
+  }
+  
+  .card {
+    width: min(520px, 92vw);
+    background: var(--card);
+    border: 1px solid var(--stroke);
+    border-radius: 18px;
+    padding: 18px;
+    backdrop-filter: blur(8px);
+  }
+  
+  .hint {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.3;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  
+  .qrWrap {
+    display: grid;
+    place-items: center;
+    gap: 10px;
+    padding: 14px 0 10px;
+  }
+  
+  .qr {
+    width: 240px;
+    height: 240px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 10px;
+  }
+  
+  .codeRow {
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+    color: var(--muted);
+  }
+  
+  .codeLabel { font-size: 13px; }
+  .code {
+    letter-spacing: .2em;
+    font-weight: 700;
+    color: var(--fg);
+  }
+  
+  .status {
+    margin-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+    min-height: 18px;
+  }
+  
+  .hidden { display: none; }
+  
+  .resultTitle { color: var(--muted); font-size: 13px; margin-bottom: 8px; }
+  .resultText {
+    background: rgba(0,0,0,.55);
+    border: 1px solid var(--stroke);
+    border-radius: 12px;
+    padding: 12px;
+    max-height: 42vh;
+    overflow: auto;
+    white-space: pre-wrap;
+    word-break: break-word;
+    margin: 0 0 12px;
+  }
+  
+  .btn {
+    appearance: none;
+    border: 1px solid rgba(255,255,255,.25);
+    background: rgba(255,255,255,.10);
+    color: var(--fg);
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-right: 10px;
+  }
+  
+  .btn:hover { background: rgba(255,255,255,.14); }
+  
+  .btnGhost {
+    background: transparent;
+  }
+  
+  .big {
+    width: 100%;
+    padding: 14px 14px;
+    font-size: 17px;
+    border-radius: 14px;
+  }
+  
+  .manual {
+    margin-top: 14px;
+    border-top: 1px solid var(--stroke);
+    padding-top: 14px;
+  }
+  
+  .manualTitle { font-weight: 700; margin-bottom: 6px; }
+  .manualSub { color: var(--muted); font-size: 13px; margin-bottom: 10px; }
+  
+  .ta {
+    width: 100%;
+    min-height: 120px;
+    background: rgba(0,0,0,.55);
+    color: var(--fg);
+    border: 1px solid var(--stroke);
+    border-radius: 12px;
+    padding: 10px;
+    font-size: 15px;
+    outline: none;
+    margin-bottom: 10px;
+  }
+  
+  .done {
+    margin-top: 14px;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 255, 120, .25);
+    background: rgba(0, 255, 120, .08);
+  }

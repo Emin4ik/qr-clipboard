@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Отправка</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="center">
+    <div class="card">
+      <div class="hint">Тапни кнопку — вставим из буфера и отправим на ПК</div>
+
+      <button id="sendBtn" class="btn big">Вставить и отправить</button>
+
+      <div id="manual" class="manual hidden">
+        <div class="manualTitle">Не удалось прочитать буфер автоматически.</div>
+        <div class="manualSub">Вставь вручную в поле ниже (долгий тап → Вставить) и нажми «Отправить».</div>
+        <textarea id="ta" class="ta" placeholder="Вставь сюда текст..."></textarea>
+        <button id="sendManualBtn" class="btn">Отправить</button>
+      </div>
+
+      <div id="done" class="done hidden">Отправлено ✅ Можно закрыть страницу.</div>
+      <div id="pStatus" class="status"></div>
+    </div>
+  </main>
+
+  <script src="/phone.js"></script>
+</body>
+</html>
